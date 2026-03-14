@@ -1,0 +1,35 @@
+{
+  "name": "uzhavan-kural",
+  "version": "1.0.0",
+  "description": "Voice-based smart farming assistant for Tamil-speaking farmers",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "dev:all": "concurrently \"npm run dev\" \"npm run client\"",
+    "seed": "node server/scripts/seedDatabase.js",
+    "check": "node server/scripts/checkSetup.js",
+    "setup": "node setup-env.js"
+  },
+  "keywords": ["farming", "tamil", "voice-assistant", "agriculture"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "multer": "^1.4.5-lts.1",
+    "axios": "^1.5.0",
+    "openai": "^4.10.0",
+    "@google-cloud/speech": "^6.0.0",
+    "@google-cloud/text-to-speech": "^5.0.0",
+    "form-data": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.0"
+  }
+}
+
